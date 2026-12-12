@@ -1,0 +1,57 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{%block title%}{%endblock%}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body class="container-fluid">
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{%url 'home'%}">Mtaa Connect</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'home' %}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{%url 'explore' %}">Explore business</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{%url 'register-home'%}">Register Business</a>
+        </li>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'login-home' %}">login</a>
+        </li>
+          </ul>
+
+
+  </div>
+  </div>
+</nav>
+<div class="container mt-3">
+  {% if messages%}
+  {% for message in messages %}
+  <div class="alert alert-info">
+    {{message}}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+</div>
+{% block content%}{% endblock %}
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{% extends "master.html"%}
+{%load static%}
+{%block title%}Home{%endblock%}
+{%block content%}
+<h1>Discover Local.Connect Better.Support Your Community.</h1>
+<h2 class="heading-h2">Find amazing businesses around your neighbourhood,explore local products and services and connect directly with entrepreneurs</h2>
+<section class="categories">
+    <h2>Explore some of our categories</h2>
+    <div class="row g-3">
+        <div class="col-md-4 sm-3 cl-1 "><a href="{% url 'explore' %} " class="category-link "><div class="category cl-1"><i class="bi bi-person-standing-dress"></i>cleaning</div></a></div>
+       <div class="col-md-4 sm-3 cl-2"> <a href="{% url 'explore' %}" class=" category-link "><div class="category cl-2"><i class="bi bi-fuel-pump"></i>gas delivery</div></a></div>
+        <div class="col-md-4 sm-3 cl-3"> <a href="{% url 'explore' %}" class="category-link "><div class="category cl-3"><i class="bi bi-pc-display-horizontal"></i>laundry</div></a></div>
+        <div class="col-md-4 sm-3 cl-4"> <a href="{% url 'explore' %}" class="category-link "><div class="category cl-4"><i class="bi bi-emoji-heart-eyes"></i>Beauty</div></a></div>
+        <div class="col-md-4 sm-3 cl-5"> <a href="{% url 'explore' %}" class="category-link "><div class="category cl-5"><i class="bi bi-fork-knife"></i>Food delivery</div></a></div>
+        <div class="col-md-4 sm-3 cl-6"> <a href="{% url 'explore' %}" class="category-link " ><div class="category cl-6"><i class="bi bi-cart-check"></i>local errands</div></a></div>
+    </div>
+</section>
+<section class="featured">
+    <h3>Discover Local Favourites</h3>
+    <div class="row">
+    <div class="card col-md-4 sm-12" style="width:400px">
+  <img class="card-img-top" src="/static/images/electronics.png" alt="Card image">
+  <div class="card-body">
+    <h4 class="card-title">Panjub Fashion and beauty</h4>
+    <p class="card-text">Glam up your look from clothes,shoes and makeup with us</p>
+    <p class="card-text">Location:Nairobi Kenya</p>
+    <a href="{%url 'explore' %}" class="btn btn-primary">View business details </a>
+  </div>
+</div>
+    <div class="card col-md-4 sm-12" style="width:400px">
+  <img class="card-img-top" src="/static/images/plumbing.png" alt="Card image">
+  <div class="card-body">
+    <h4 class="card-title">Faith Gas Station</h4>
+    <p class="card-text">We sell gas and also buy cylinders at affordable rates</p>
+    <p class="card-text">Location:Nairobi.Also mobile services in areas around Kiambu</p>
+    <a href="{% url 'explore' %}" class="btn btn-primary">View business details </a>
+  </div>
+</div>
+    <div class="card col-md-4 sm-12" style="width:400px">
+  <img class="card-img-top" src="/static/images/fashion.png" alt="Card image">
+  <div class="card-body">
+    <h4 class="card-title">Ngara laundry services</h4>
+    <p class="card-text">Get your clothes,shoes and any type of laundry clean at affordable rates</p>
+    <p class="card-text">Location:Thika</p>
+    <a href="{% url 'explore'%}" class="btn btn-primary">View business details </a>
+  </div>
+</div>
+    </div>
+</section>
+<section class="section-2 ms-auto">
+<a href="{% url 'explore'%}"><button class="btn-primary"><i class="bi bi-search-heart"></i>Explore Business</button></a>
+<a href="{% url 'register-home'%}"><button class="btn-primary"><i class="bi bi-pen-fill"></i>Register Business</button></a>
+<h3 class=>Your Community Your MarketPlace</h3>
+<i class="bi bi-chat-heart-fill"></i>
+<h4>Connecting Communities<i class="bi bi-people"></i> <br>
+    One Business at a time</h4>
+</section>
+<div class="ending">
+    <h5>contact us today</h5>
+    <p>mtaaconect@gmail.com</p>
+</div>
+{% endblock %}
